@@ -1,0 +1,39 @@
+apiVersion: networking.k8s.io/v1beta1
+kind: Ingress
+metadata:
+  name: ingress-test
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  rules:
+  - host: entrada1.mydomain.com
+    http:
+      paths:
+      - path: /app1
+        pathType: Prefix
+        backend:
+          service: app-v1
+          port:
+              number: 8080
+      - path: /app2
+        pathType: Prefix
+        backend:
+          service: api-server-svc
+          port:
+              number: 9090
+
+  - host: entrada2.mydomain.com
+    http:
+      paths:
+      - path: /servicio1
+        pathType: Prefix
+        backend:
+          service: app-v1
+          port:
+              number: 8080
+      - path: /servicio2
+        pathType: Prefix
+        backend:
+          service: api-server-svc
+          port:
+              number: 9090

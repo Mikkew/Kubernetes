@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución / empaquetado
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+
+# Variables de entorno (archivos .env)
+.env
+.env.local
+
+# IDE / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Base de datos SQLite (si se usa en desarrollo)
+*.sqlite3
+*.db
+
+# Cache de pytest / testing
+.pytest_cache/
+.mypy_cache/
+
+# Archivos de Docker (si no quieres subirlos, opcional)
+# Dockerfile
+# docker-compose.yml
